@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional sample template 2026</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <section class="banner">
+    <header>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="Services.html">Services</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+      </nav>
+      <a href="#" class="logo"><span>my </span>sample work</a>
+    </header>
+    <div class="content">
+      <h3>Hi</h3>
+      <h2>Welcome to <span id="text">My</span> Sample Work</h2>
+      <p>
+        This is a simple professional template for showcasing my work. I am a
+        creative and motivated web developer who is passionate about designing
+        and developing modern websites
+      </p>
+      <button class="chat">
+        Get Started
+        <a href="https://www.wechat.com/" target="_blank">
+          <ion-icon name="logo-wechat"></ion-icon>
+        </a>
+      </button>
+
+      <button class="learn-more">
+        Learn More
+        <a href="https://www.youtube.com/" target="_blank">
+          <ion-icon name="logo-youtube"></ion-icon>
+        </a>
+      </button>
+    </div>
+    <img src="colors.png" class="colors" alt="Colors" />
+    <img src="hand.png" class="Hand" alt="Hand" />
+    <ul class="sci">
+      <li>
+        <a href="https://www.facebook.com/logins/" target="_blank">
+          <ion-icon name="logo-facebook"></ion-icon>
+        </a>
+      </li>
+      <li>
+        <a href="https://twitter.com/" target="_blank">
+          <ion-icon name="logo-twitter"></ion-icon>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.instagram.com/" target="_blank">
+          <ion-icon name="logo-instagram"></ion-icon>
+        </a>
+      </li>
+    </ul>
+    <div class="dayNight">
+      <ion-icon name="moon-outline"></ion-icon>
+      <ion-icon name="sunny-outline"></ion-icon>
+    </div>
+  </section>
+
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <script>
+    let banner = document.querySelector(".banner");
+    let dayNight = document.querySelector(".dayNight");
+
+    dayNight.onclick = function () {
+      banner.classList.toggle("night");
+    };
+  </script>
+
+  <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+  <script>
+    var typed = new Typed("#text", {
+      strings: ["My", " Professional", "Creative"],
+      typeSpeed: 50,
+      backSpeed: 50,
+      backDelay: 1500,
+      loop: true,
+    });
+  </script>
+</body>
+
+</html>

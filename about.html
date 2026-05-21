@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional sample template 2026</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="about.css" />
+</head>
+
+<body>
+  <section class="banner">
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="Services.html">Services</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#" class="logo"><span>my </span>sample work </a>
+    </header>
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <h2>Who I Am</h2>
+          <h3>Web Developer</h3>
+          <p>
+            I am a passionate web developer with a love for creating beautiful
+            and functional websites. With a background in design and
+            development, I have the skills and creativity to bring your vision
+            to life. Whether you need a simple portfolio or a complex
+            e-commerce site, I am here to help you achieve your goals.
+          </p>
+          <p>
+            I have experience working with a variety of technologies,
+            including HTML, CSS, JavaScript, and popular frameworks like React
+            and Vue. I am always eager to learn new skills and stay up-to-date
+            with the latest trends in web development.
+          </p>
+        </div>
+      </div>
+    </section>
+    <img src="colors.png" class="colors" alt="Colors" />
+    <img src="hand.png" class="Hand" alt="Hand" />
+    <ul class="sci">
+      <li>
+        <a href="https://www.facebook.com/logins/" target="_blank">
+          <ion-icon name="logo-facebook"></ion-icon>
+        </a>
+      </li>
+      <li>
+        <a href="https://twitter.com/" target="_blank">
+          <ion-icon name="logo-twitter"></ion-icon>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.instagram.com/" target="_blank">
+          <ion-icon name="logo-instagram"></ion-icon>
+        </a>
+      </li>
+    </ul>
+    <div class="dayNight">
+      <ion-icon name="moon-outline"></ion-icon>
+      <ion-icon name="sunny-outline"></ion-icon>
+    </div>
+  </section>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <script>
+    let banner = document.querySelector(".banner");
+    let dayNight = document.querySelector(".dayNight");
+
+    dayNight.onclick = function () {
+      banner.classList.toggle("night");
+    };
+  </script>
+
+  <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+  <script>
+    var typed = new Typed("#text", {
+      strings: ["My", " Professional", "Creative"],
+      typeSpeed: 50,
+      backSpeed: 50,
+      backDelay: 1500,
+      loop: true,
+    });
+  </script>
+  <section>
+    <div class="contact">
+      <div class="contact-info">
+        <h2>Contact Information</h2>
+        <p>Email: example@email.com</p>
+        <p>Phone: 123-456-7890</p>
+      </div>
+    </div>
+  </section>
+</body>
+
+</html>
