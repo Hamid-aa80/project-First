@@ -4,10 +4,9 @@ my sample work
 ## LIVE SITE
 
 Live website:
-https://hamid-aa80.github.io/project-First/
+https://hamid-aa80.github.io/Flower--Shop/
 Repository:
-https://github.com/Hamid-aa80/project-First
-
+https://github.com/Hamid-aa80/Flower--Shop.git
 
 ## PROJECT OVERVIEW
 
